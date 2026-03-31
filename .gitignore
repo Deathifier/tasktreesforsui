@@ -1,0 +1,21 @@
+# Environment files
+.env
+.env.local
+
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Move publication metadata (generated, environment-specific)
+Pub.*.toml
+
+# Build outputs
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store

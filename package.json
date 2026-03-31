@@ -1,0 +1,22 @@
+{
+  "name": "tasktreesforsui",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.17.0",
+  "scripts": {
+    
+  },
+  "dependencies": {
+    "@mysten/sui": "^2.0.0",
+    "@noble/hashes": "^1.8.0",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@mysten/prettier-plugin-move": "^0.3.5",
+    "@types/node": "^24.10.4",
+    "prettier": "^3.3.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.1"
+  }
+}
